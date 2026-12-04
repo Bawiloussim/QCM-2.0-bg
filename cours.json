@@ -1,0 +1,8 @@
+[
+{"classe":"Informatique","lecon":"Algorithmique","pdf":"informatique/algorithmique.pdf","pages":10,"taille":"0,5 Mo","niveau":"Collège – Lycée","examen":"alg","icone":"🧩","description":"Variables, conditions, boucles, fonctions et algorithmes classiques, du pseudo-code à Python."},
+{"classe":"Informatique","lecon":"Excel (tableur)","pdf":"informatique/excel.pdf","pages":11,"taille":"0,5 Mo","niveau":"Collège – Lycée","examen":"xls","icone":"📊","description":"Saisie, mise en forme, formules, tri et filtres, graphiques, et projet final : gérer les notes de la classe."},
+{"classe":"Informatique","lecon":"Scratch","pdf":"informatique/scratch.pdf","pages":41,"taille":"3 Mo","niveau":"Collège – Lycée","examen":"scr","icone":"🐱","description":"Initiation ludique à la programmation par blocs : animations, histoires et jeux."},
+{"classe":"Informatique","lecon":"Systèmes embarqués (Arduino)","pdf":"informatique/systemes-embarques.pdf","pages":32,"taille":"0,4 Mo","niveau":"Collège – Lycée","examen":"ard","icone":"🔌","description":"Câblage trou par trou, LED, capteurs LDR et PIR, servomoteur, 3 projets et 8 missions de TD."},
+{"classe":"Informatique","lecon":"Développement web (HTML et CSS)","pdf":"informatique/html-css.pdf","pages":37,"taille":"1,9 Mo","niveau":"Collège","examen":"web","icone":"🌐","description":"Créer sa première page web : balises, mise en page, Flexbox, projet de site et 20 exercices."},
+{"classe":"Informatique","lecon":"Intelligence artificielle","pdf":"informatique/intelligence-artificielle.pdf","pages":11,"taille":"0,1 Mo","niveau":"Collège","examen":"ia","icone":"🤖","description":"Naissance et fonctionnement de l’IA, bien écrire un prompt, usages à l’école et charte responsable."}
+]
